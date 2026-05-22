@@ -12,8 +12,8 @@ export default function App() {
       <Header />
       <Routes>
         <Route path='/' element={<Landing />}></Route>
-        <Route path='/Dashboard' element={<Dashboard />} />
-        <Route path='/Examinations' element={<Examination />} />
+        <Route path='/dashboard' element={<Dashboard />} />
+        <Route path='/examinations' element={<Examination />} />
       </Routes>
     </BrowserRouter>
   );
